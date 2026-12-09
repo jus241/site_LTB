@@ -42,18 +42,19 @@ body {
 }
 .brand-text h1  {
     font-size: 17px;
-    font-weight: 700;
+    font-weight: bold;
+    text-transform: uppercase;
     margin: 0 0 4px;
 }
 
 .brand-text h1 span {
-    color: #ffc107;
+    color: var(--couleur-jaune);
     font-size: 15px;
 }
 
 .brand-text span {
-    color: #0055aa;
-    font-size: 11px;
+    color: var(--blanc);
+    font-size: 14px;
 }
 /* 5. Liens de navigation */
 .sidebar-nav {

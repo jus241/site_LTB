@@ -22,7 +22,7 @@
                 </a>
                 <a href="accueil.html" class="nav-link">
                     <i class="fa-solid fa-house"></i>
-                    <span>Accueil du site</span>
+                    <span>Accueil</span>
                 </a>
                 <p class="nav-heading">VIE SCOLAIRE</p>
                 <a href="filieres.html" class="nav-link">
