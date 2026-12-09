@@ -1,0 +1,222 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #212529;
+}
+/* 2. Organisation générale */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+/* 3. Sidebar */
+.sidebar{
+    width: 290px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    background: var(--primary-color);
+    color: var(--blanc);
+    overflow-y: auto;
+    transition: transform 0.3s ease;
+}
+/* 4. Identité / logo */
+.sidebar-brand {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px solid #495057;
+}
+.brand-logo img {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    color: #212529;
+}
+.brand-text h1  {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 4px;
+}
+
+.brand-text h1 span {
+    color: #ffc107;
+    font-size: 15px;
+}
+
+.brand-text span {
+    color: #0055aa;
+    font-size: 11px;
+}
+/* 5. Liens de navigation */
+.sidebar-nav {
+    flex: 1;
+    padding: 18px 12px;
+}
+.nav-heading {
+    margin: 18px 10px 8px;
+    color: #adb5bd;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+      padding: 11px 12px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+    color: #f8f9fa;
+    text-decoration: none;
+    font-size: 13px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav-link i {
+    width: 19px;
+    text-align: center;
+    font-size: 15px;
+}
+.nav-link:hover {
+    background: #343a40;
+    color: #fff;
+}
+.nav-link.active {
+    background: #0d6efd;
+    color: #fff;
+}
+/* 6. Profil et déconnexion */
+.sidebar-bottom {
+    padding: 15px 12px;
+    border-top: 1px solid #495057;
+}
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 5px 14px;
+}
+.admin-avatar {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #1e3a8a;
+    color: #fff;
+}
+.admin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.admin-info strong {
+    font-size: 12px;
+}
+.admin-info span {
+    color: #adb5bd;
+    font-size: 10px;
+}
+.logout-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    color: #f8f9fa;
+    text-decoration: none;
+    font-size: 13px;
+}
+.logout-link:hover {
+    background: #343a40;
+    color: #ffc107;
+}
+/* 7. Partie droite */
+.main-content {
+    width: calc(100% - 270px);
+    min-height: 100vh;
+    margin-left: 270px;
+    padding: 28px;
+}
+.content-header {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dee2e6;
+}
+.content-header h2 {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.content-header p {
+    margin: 5px 0 0;
+    color: #6c757d;
+    font-size: 13px;
+}
+.content-placeholder {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    background: #fff;
+}
+/* 8. Boutons mobiles : cachés sur ordinateur */
+.mobile-menu-btn,
+.close-sidebar-btn,
+.sidebar-overlay {
+    display: none;
+}
+/* 9. Adaptation aux téléphones et petites tablettes */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 270px;
+        transform: translateX(-100%);
+    }
+    .sidebar.is-open {
+        transform: translateX(0);
+    }
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 75px 18px 25px;
+    }
+    .mobile-menu-btn {
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        z-index: 900;
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        border: 0;
+        border-radius: 8px;
+        background: #212529;
+        color: #fff;
+        font-size: 18px;
+    }
+    .close-sidebar-btn {
+        display: grid;
+        place-items: center;
+        margin-left: auto;
+        border: 0;
+        background: transparent;
+        color: #fff;
+        font-size: 20px;
+    }
+    .sidebar-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 950;
+        background: rgba(0, 0, 0, 0.45);
+    }
+    .sidebar-overlay.is-visible {
+        display: block;
+    }
+}
