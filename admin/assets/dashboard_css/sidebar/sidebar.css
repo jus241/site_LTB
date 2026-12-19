@@ -1,16 +1,7 @@
-body {
-    font-family: Arial, sans-serif;
-    background: #f5f6fa;
-    color: #212529;
-}
-/* 2. Organisation générale */
-.dashboard {
-    display: flex;
-    min-height: 100vh;
-}
+
 /* 3. Sidebar */
 .sidebar{
-    width: 290px;
+    width: 299px;
     height: 100vh;
     position: fixed;
     top: 0;
@@ -21,7 +12,18 @@ body {
     background: var(--primary-color);
     color: var(--blanc);
     overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.45) transparent;
     transition: transform 0.3s ease;
+}
+
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.45);
+    border-radius: 3px;
 }
 /* 4. Identité / logo */
 .sidebar-brand {
@@ -30,30 +32,31 @@ body {
     align-items: center;
     gap: 12px;
     padding: 20px;
-    border-bottom: 1px solid #495057;
+    border-bottom: 1px solid var( --color-border);
 }
 .brand-logo img {
-    width: 50px;
-    height: 50px;
+    width: 60px;
+    height: 60px;
     flex-shrink: 0;
-    display: grid;
+    /* display: grid; */
     place-items: center;
     color: #212529;
 }
 .brand-text h1  {
-    font-size: 17px;
-    font-weight: 700;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
     margin: 0 0 4px;
 }
 
 .brand-text h1 span {
-    color: #ffc107;
-    font-size: 15px;
+    color: var(--couleur-jaune);
+     font-size: 18px;
 }
 
 .brand-text span {
-    color: #0055aa;
-    font-size: 11px;
+    color: var(--blanc);
+    font-size: 14px;
 }
 /* 5. Liens de navigation */
 .sidebar-nav {
@@ -62,9 +65,9 @@ body {
 }
 .nav-heading {
     margin: 18px 10px 8px;
-    color: #adb5bd;
-    font-size: 10px;
-    font-weight: 700;
+    color: var(--blanc);
+    font-size: 12px;
+    font-weight: bold;
     letter-spacing: 1px;
 }
 .nav-link {
@@ -74,7 +77,7 @@ body {
       padding: 11px 12px;
     margin-bottom: 5px;
     border-radius: 7px;
-    color: #f8f9fa;
+    color: var(--blanc);
     text-decoration: none;
     font-size: 13px;
     transition: background 0.2s, color 0.2s;
@@ -84,19 +87,20 @@ body {
     width: 19px;
     text-align: center;
     font-size: 15px;
+    color: var( --couleur-jaune);
 }
 .nav-link:hover {
-    background: #343a40;
-    color: #fff;
+    background: var(--degrade1);
+    color: var(--blanc);
 }
 .nav-link.active {
-    background: #0d6efd;
-    color: #fff;
+    background-color: var(--active);
+    color: var(--blanc);
 }
 /* 6. Profil et déconnexion */
 .sidebar-bottom {
-    padding: 15px 12px;
-    border-top: 1px solid #495057;
+    padding: 8px 10px;
+    border-top: 1px solid var( --couleur-jaune);
 }
 .admin-profile {
     display: flex;
@@ -104,14 +108,19 @@ body {
     gap: 10px;
     padding: 5px 5px 14px;
 }
+
 .admin-avatar {
     width: 38px;
     height: 38px;
     display: grid;
     place-items: center;
     border-radius: 50%;
-    background: #1e3a8a;
-    color: #fff;
+    background: var(--degrade);
+    color: var(--blanc);
+}
+   
+.admin-avatar i{
+    color: var(--couleur-jaune)
 }
 .admin-info {
     display: flex;
@@ -120,9 +129,10 @@ body {
 }
 .admin-info strong {
     font-size: 12px;
+    font-weight: bolder;
 }
 .admin-info span {
-    color: #adb5bd;
+    color: var(--blanc);
     font-size: 10px;
 }
 .logout-link {
@@ -131,41 +141,16 @@ body {
     gap: 12px;
     padding: 10px 12px;
     border-radius: 7px;
-    color: #f8f9fa;
+    color: var(--blanc);
     text-decoration: none;
     font-size: 13px;
 }
 .logout-link:hover {
-    background: #343a40;
-    color: #ffc107;
-}
-/* 7. Partie droite */
-.main-content {
-    width: calc(100% - 270px);
-    min-height: 100vh;
-    margin-left: 270px;
-    padding: 28px;
-}
-.content-header {
-    padding-bottom: 20px;
-    border-bottom: 1px solid #dee2e6;
-}
-.content-header h2 {
-    font-size: 23px;
-    font-weight: 700;
+    background: var(--degrade);
+    color: var(--couleur-jaune);
 }
 
-.content-header p {
-    margin: 5px 0 0;
-    color: #6c757d;
-    font-size: 13px;
-}
-.content-placeholder {
-    margin-top: 25px;
-    padding: 25px;
-    border-radius: 10px;
-    background: #fff;
-}
+
 /* 8. Boutons mobiles : cachés sur ordinateur */
 .mobile-menu-btn,
 .close-sidebar-btn,

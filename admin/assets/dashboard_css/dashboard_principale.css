@@ -1,3 +1,25 @@
 @import url(../../../components/variables/variables.css);
 @import url(dashboard/dashboard.css);
 @import url(sidebar/sidebar.css);
+@import url(Header/header.css);
+
+/*  Organisation générale */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Partie droite */
+.main-content {
+    width: calc(100% - 299px);
+    min-height: 100vh;
+    margin-left: 299px;
+    padding: 0 24px 24px;
+    box-sizing: border-box;
+}
+.content-placeholder {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    background: #f00909;
+}

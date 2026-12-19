@@ -8,13 +8,13 @@ body{
     display: flex;
 }
 
-.sidebar{
+/* .sidebar{
     width: 260px;
     min-height: 100vh;
     background-color: var(--primary-color);
     flex-shrink: 0;
     overflow-y: auto;
-}
+} */
 
 .main-content{
     flex: 1;

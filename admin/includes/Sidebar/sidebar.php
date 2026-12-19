@@ -6,7 +6,7 @@
                 <img src="../asset/images/logo/logo_sans_fond_ltb.webp" ...>                        
                 </div>
                 <div class="brand-text">
-                    <h1>Lycée technique <br> de <span>BIKELE</span></h1>
+                    <h1>Lycée technique de <span>BIKELE</span></h1>
                     <span>Administration</span>
                 </div>
                 <button class="close-sidebar-btn" id="closeSidebar" aria-label="Fermer le menu">
@@ -22,7 +22,7 @@
                 </a>
                 <a href="accueil.html" class="nav-link">
                     <i class="fa-solid fa-house"></i>
-                    <span>Accueil du site</span>
+                    <span>Accueil</span>
                 </a>
                 <p class="nav-heading">VIE SCOLAIRE</p>
                 <a href="filieres.html" class="nav-link">
@@ -37,7 +37,7 @@
                     <i class="fa-solid fa-calendar-days"></i>
                     <span>Événements</span>
                 </a>
-                <p class="nav-heading">GESTION DES PERSONNES</p>
+                <p class="nav-heading">GESTION DES MEMBRES</p>
                 <a href="eleves.html" class="nav-link">
                     <i class="fa-solid fa-user-graduate"></i>
                     <span>Élèves</span>
