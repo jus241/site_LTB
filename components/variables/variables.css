@@ -3,7 +3,11 @@
   --blanc: #ffffff;
   --primary-color: #132297;
   --degrade: rgba(40, 53, 147, 0.98);
+  --active: #0d6efd;
+  --degrade1: #606fda80;
+
   --color-text: rgba(33, 37, 41, 0.75);
+  --color-text2: #adb5bd;
   --color-border: #495057;
 
   --font-family-base: "Poppins", sans-serif;
@@ -40,6 +44,7 @@
   --transition-fast: 0.2s ease;
   --transition-base: 0.3s ease;
   --transition-slow: 0.5s ease;
+  
 
   --bg: var(--primary-color);
   --bg-footer-color: var(--primary-color);
