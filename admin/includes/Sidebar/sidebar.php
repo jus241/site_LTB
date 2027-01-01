@@ -1,9 +1,9 @@
-
+<?php $currentAdminPage = basename($_SERVER['SCRIPT_NAME'] ?? ''); ?>
     <aside class="sidebar" id="sidebar">
             <!-- En-tête / identité du portail -->
             <div class="sidebar-brand">
                 <div class="brand-logo">
-                <img src="../asset/images/logo/logo_sans_fond_ltb.webp" ...>                        
+                    <img src="../asset/images/logo/logo_sans_fond_ltb.webp" alt="Logo du Lycée technique de BIKELE">
                 </div>
                 <div class="brand-text">
                     <h1>Lycée technique de <span>BIKELE</span></h1>
@@ -16,38 +16,38 @@
             <!-- Navigation principale -->
             <nav class="sidebar-nav" aria-label="Navigation principale">
                 <p class="nav-heading">MENU PRINCIPAL</p>
-                <a href="index.html" class="nav-link active">
+                <a href="dashboard.php" class="nav-link<?= $currentAdminPage === 'dashboard.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'dashboard.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-gauge-high"></i>
                     <span>Tableau de bord</span>
                 </a>
-                <a href="accueil.html" class="nav-link">
+                <a href="pages/Accueil.php" class="nav-link<?= $currentAdminPage === 'Accueil.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'Accueil.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-house"></i>
                     <span>Accueil</span>
                 </a>
                 <p class="nav-heading">VIE SCOLAIRE</p>
-                <a href="filieres.html" class="nav-link">
+                <a href="pages/filieres.php" class="nav-link<?= $currentAdminPage === 'filieres.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'filieres.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-book-open"></i>
                     <span>Filières</span>
                 </a>
-                <a href="actualites.html" class="nav-link">
+                <a href="pages/actualites.php" class="nav-link<?= $currentAdminPage === 'actualites.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'actualites.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-newspaper"></i>
                     <span>Actualités</span>
                 </a>
-                <a href="evenements.html" class="nav-link">
+                <a href="pages/evenements.php" class="nav-link<?= $currentAdminPage === 'evenements.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'evenements.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-calendar-days"></i>
                     <span>Événements</span>
                 </a>
                 <p class="nav-heading">GESTION DES MEMBRES</p>
-                <a href="eleves.html" class="nav-link">
+                <a href="pages/eleves.php" class="nav-link<?= $currentAdminPage === 'eleves.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'eleves.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-user-graduate"></i>
                     <span>Élèves</span>
                 </a>
-                <a href="enseignants.html" class="nav-link">
+                <a href="pages/enseignants.php" class="nav-link<?= $currentAdminPage === 'enseignants.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'enseignants.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-chalkboard-user"></i>
                     <span>Enseignants</span>
                 </a>
                 <p class="nav-heading">COMMUNICATION</p>
-                <a href="messages.html" class="nav-link">
+                <a href="pages/messages.php" class="nav-link<?= $currentAdminPage === 'messages.php' ? ' active' : '' ?>"<?= $currentAdminPage === 'messages.php' ? ' aria-current="page"' : '' ?>>
                     <i class="fa-solid fa-envelope"></i>
                     <span>Messages</span>
                 </a>

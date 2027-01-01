@@ -1,6 +1,11 @@
 :root {
   --couleur-jaune: #fee909;
   --blanc: #ffffff;
+  --red: red;
+  --blanc_degrade: #f1f5f9;
+  --blanc_degrade1: #f1f5f979;
+  --blanc_degrade2: #e5e7eb;
+  --blanc_degrade3: #475569;
   --primary-color: #132297;
   --degrade: rgba(40, 53, 147, 0.98);
   --active: #0d6efd;
@@ -9,7 +14,9 @@
   --color-text: rgba(33, 37, 41, 0.75);
   --color-text2: #adb5bd;
   --color-border: #495057;
-
+  --color-border1: #64748b;
+ --header-search: #f1f5f9;
+ --header-search_i: #1e293b;
   --font-family-base: "Poppins", sans-serif;
   --font-size-title-1: 2rem;
   --font-size-title-h2: 1.5rem;

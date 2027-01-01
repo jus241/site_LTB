@@ -9,17 +9,11 @@
             <i class="fa-solid fa-bars"></i>
         </button>
         <!-- SIDEBAR -->
-        <?php require_once __DIR__ . '/includes/sidebar/sidebar.php'; ?>
+        <?php require_once __DIR__ . '/includes/Sidebar/sidebar.php'; ?>
         <div class="sidebar-overlay" id="sidebarOverlay"></div>
         <!-- CONTENU PRINCIPAL : exemple de zone de travail -->
         <main class="main-content">
             <?php require_once __DIR__ . '/includes/Header/Header.php'; ?>
-
-            <!-- <section class="content-placeholder">
-                <h3>Zone de contenu</h3>
-                <p>Les statistiques et les informations de l'école
-                    seront affichées ici.</p>
-            </section> -->
         </main>
     </div>
 
